@@ -1,4 +1,4 @@
-#test cases
+
 # Playwright-SauceDemo-POM
 
 End-to-End test automation framework for **https://www.saucedemo.com/**, built with
