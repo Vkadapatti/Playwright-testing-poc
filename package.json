@@ -1,0 +1,30 @@
+{
+  "name": "playwright-saucedemo-pom",
+  "version": "1.0.0",
+  "description": "End-to-End Playwright Automation Framework (POM) for https://www.saucedemo.com/",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:login": "npx playwright test tests/login.spec.js",
+    "test:inventory": "npx playwright test tests/inventory.spec.js",
+    "test:cart": "npx playwright test tests/cart.spec.js",
+    "test:checkout": "npx playwright test tests/checkout.spec.js",
+    "report": "npx playwright show-report reports/html-report",
+    "codegen": "npx playwright codegen https://www.saucedemo.com/"
+  },
+  "keywords": [
+    "playwright",
+    "pom",
+    "e2e",
+    "automation",
+    "saucedemo"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.62.0",
+    "@types/node": "^26.1.2"
+  }
+}

@@ -1,0 +1,109 @@
+<testsuites id="" name="" tests="25" failures="1" skipped="0" errors="0" time="47.499348000000005">
+<testsuite name="cart.spec.js" timestamp="2026-07-28T12:52:40.438Z" hostname="chromium" tests="4" failures="0" skipped="0" time="44.788" errors="0">
+<testcase name="Module: Cart › TC_017 - Verify added products are displayed in the shopping cart" classname="cart.spec.js" time="11.783">
+</testcase>
+<testcase name="Module: Cart › TC_018 - Verify removing a product from the shopping cart" classname="cart.spec.js" time="11.237">
+</testcase>
+<testcase name="Module: Cart › TC_019 - Verify &quot;Continue Shopping&quot; button functionality" classname="cart.spec.js" time="10.876">
+</testcase>
+<testcase name="Module: Cart › TC_020 - Verify &quot;Checkout&quot; button functionality" classname="cart.spec.js" time="10.892">
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.js" timestamp="2026-07-28T12:52:40.438Z" hostname="chromium" tests="5" failures="0" skipped="0" time="38.436" errors="0">
+<testcase name="Module: Checkout › TC_021 - Verify checkout with valid customer information" classname="checkout.spec.js" time="11.776">
+</testcase>
+<testcase name="Module: Checkout › TC_022 - Verify checkout with missing First Name" classname="checkout.spec.js" time="7.962">
+</testcase>
+<testcase name="Module: Checkout › TC_023 - Verify checkout with missing Last Name" classname="checkout.spec.js" time="7.547">
+</testcase>
+<testcase name="Module: Checkout › TC_024 - Verify checkout with missing Postal Code" classname="checkout.spec.js" time="6.873">
+</testcase>
+<testcase name="Module: Checkout › TC_025 - Verify successful order completion" classname="checkout.spec.js" time="4.278">
+</testcase>
+</testsuite>
+<testsuite name="inventory.spec.js" timestamp="2026-07-28T12:52:40.438Z" hostname="chromium" tests="8" failures="1" skipped="0" time="34.752" errors="0">
+<testcase name="Module: Inventory › TC_009 - Verify Inventory page is displayed after successful login" classname="inventory.spec.js" time="2.17">
+</testcase>
+<testcase name="Module: Inventory › TC_010 - Verify all six products are displayed" classname="inventory.spec.js" time="2.395">
+</testcase>
+<testcase name="Module: Inventory › TC_011 - Verify product details are displayed for every product" classname="inventory.spec.js" time="3.859">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\inventory-Module-Inventory-3e577-displayed-for-every-product-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\inventory-Module-Inventory-3e577-displayed-for-every-product-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\inventory-Module-Inventory-3e577-displayed-for-every-product-chromium\error-context.md]]
+
+[[ATTACHMENT|..\test-results\inventory-Module-Inventory-3e577-displayed-for-every-product-chromium\trace.zip]]
+]]>
+</system-out>
+<failure message="Product &quot;Sauce Labs Backpack&quot; should show name, price, image and Add to Cart" type="expect.toBe">
+<![CDATA[  [chromium] › inventory.spec.js:27:3 › Module: Inventory › TC_011 - Verify product details are displayed for every product 
+
+    Error: Product "Sauce Labs Backpack" should show name, price, image and Add to Cart
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      33 |     for (const name of names) {
+      34 |       const isComplete = await inventoryPage.verifyProductDetails(name);
+    > 35 |       expect(isComplete, `Product "${name}" should show name, price, image and Add to Cart`).toBe(
+         |                                                                                              ^
+      36 |         true
+      37 |       );
+      38 |     }
+        at C:\Users\vinay\Downloads\Playwright-SauceDemo-POM\Playwright-SauceDemo-POM\tests\inventory.spec.js:35:94
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\inventory-Module-Inventory-3e577-displayed-for-every-product-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\inventory-Module-Inventory-3e577-displayed-for-every-product-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\inventory-Module-Inventory-3e577-displayed-for-every-product-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\inventory-Module-Inventory-3e577-displayed-for-every-product-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\inventory-Module-Inventory-3e577-displayed-for-every-product-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Module: Inventory › TC_012 - Verify adding a single product to the cart" classname="inventory.spec.js" time="8.523">
+</testcase>
+<testcase name="Module: Inventory › TC_013 - Verify adding multiple products to the cart" classname="inventory.spec.js" time="7.597">
+</testcase>
+<testcase name="Module: Inventory › TC_014 - Verify removing a product from the Inventory page" classname="inventory.spec.js" time="4.391">
+</testcase>
+<testcase name="Module: Inventory › TC_015 - Verify sorting products by Name (A -&gt; Z)" classname="inventory.spec.js" time="2.308">
+</testcase>
+<testcase name="Module: Inventory › TC_016 - Verify sorting products by Price (Low -&gt; High)" classname="inventory.spec.js" time="3.509">
+</testcase>
+</testsuite>
+<testsuite name="login.spec.js" timestamp="2026-07-28T12:52:40.438Z" hostname="chromium" tests="8" failures="0" skipped="0" time="16.384" errors="0">
+<testcase name="Module: Login › TC_001 - Verify login with valid username and password" classname="login.spec.js" time="2.298">
+</testcase>
+<testcase name="Module: Login › TC_002 - Verify login with an invalid username" classname="login.spec.js" time="2.014">
+</testcase>
+<testcase name="Module: Login › TC_003 - Verify login with an invalid password" classname="login.spec.js" time="2.015">
+</testcase>
+<testcase name="Module: Login › TC_004 - Verify login with empty username" classname="login.spec.js" time="2.047">
+</testcase>
+<testcase name="Module: Login › TC_005 - Verify login with empty password" classname="login.spec.js" time="1.675">
+</testcase>
+<testcase name="Module: Login › TC_006 - Verify login with both username and password empty" classname="login.spec.js" time="1.835">
+</testcase>
+<testcase name="Module: Login › TC_007 - Verify login using locked_out_user" classname="login.spec.js" time="2.407">
+</testcase>
+<testcase name="Module: Login › TC_008 - Verify login using problem_user" classname="login.spec.js" time="2.093">
+</testcase>
+</testsuite>
+</testsuites>
